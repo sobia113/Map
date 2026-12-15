@@ -1,5 +1,10 @@
 # Map Marker — Saved Locations Prototype
 
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#built-with) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#built-with) [![Google Maps](https://img.shields.io/badge/Google-Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)](#built-with) [![Moment.js](https://img.shields.io/badge/Moment.js-0C5A8A?style=for-the-badge&logo=moment&logoColor=white)](#built-with)
+
+**Project tags:** react · javascript · google-maps · geocoding · maps · localstorage
+
+
 A small, legacy React prototype that demonstrates address lookup, a Google Maps marker, and a list of saved favorite locations.
 
 ## Features
