@@ -32,29 +32,29 @@ The application source is inside the `map/` directory.
 cd map
 ```
 
-2. Install the dependencies:
+2. Install dependencies:
 
 ```bash
 npm install
-``
+```
 
-3. Configure a Google Maps API key in `index.html`. Use a restricted key with only the required Maps JavaScript and Geocoding APIs enabled. Do not commit a real unrestricted key.
+3. Add a restricted Google Maps API key in `index.html` by replacing `YOUR_GOOGLE_MAPS_API_KEY`. Enable only the Maps JavaScript and Geocoding APIs required by the project. Do not commit a real unrestricted key.
 
 4. Generate the browser bundle:
 
 ```bash
 npm run watch
-``
+```
 
 5. Serve the `map/` directory with a local web server and open `index.html`. The page loads the generated `compiled.js` bundle.
 
-## Important Compatibility Note
+## Compatibility Note
 
-This is an older learning project using React 0.13 and Browserify/Reactify. Its dependencies and build setup are dated, so a modern Node.js environment may require compatibility work. Review and test the build before treating it as a production-ready application.
+This is an older learning project using React 0.13 and Browserify/Reactify. Its dependencies and build setup are dated, so a modern Node.js environment may require compatibility work. Review and test the build before treating it as production-ready.
 
 ## Future Improvements
 
 - Upgrade to a supported React version and modern build tooling.
 - Add clear loading and geocoding error states.
 - Add tests for saving, removing, and restoring favorite locations.
-- Move map configuration into a safer deployment setup and restrict API credentials.
+- Keep map credentials restricted and out of source control.
